@@ -1,0 +1,43 @@
+# Some files
+CodeForces/Coding_Tracker.numbers
+.obsidian/
+
+# MAC-OS JUNK
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.fseventsd
+.DocumentRevisions-V100
+.TemporaryItems
+.apdisk
+.DS_Store?
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# VENVS
+.venv/
+venv/
+env/
+ENV/
+.python-version.local
+
+# VSCODE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+
